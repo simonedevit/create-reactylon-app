@@ -12,7 +12,7 @@
     "@babylonjs/core": "^9",
     "@babylonjs/gui": "^9",
     "@babylonjs/havok": "^1.3.10",
-    "reactylon": "^3.0.0"
+    "reactylon": "^3.6.0"
   },
   "devDependencies": {
     "@babel/core": "^7.17.3",
